@@ -1,0 +1,130 @@
+{
+  "verifiedAt": "2026-12-10",
+  "companies": [
+    {
+      "name": "Virtusa",
+      "industry": "IT Services · Digital Engineering",
+      "location": "Navalur & Manapakkam, Chennai",
+      "campus": "34 IT Highway (Navalur) · DLF IT Park",
+      "description": "A global digital engineering and technology consulting company delivering enterprise software, cloud transformation and digital solutions.",
+      "website": "https://www.virtusa.com/",
+      "careers": "https://www.virtusa.com/careers",
+      "careerLabel": "Official careers",
+      "sources": [
+        "https://www.linkedin.com/company/virtusa",
+        "https://www.bsigroup.com/en-NZ/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/VIRTUS-0047428496-019/",
+        "https://www.virtusa.com/our-offices/apac/location-24",
+        "https://www.virtusa.com/our-offices/apac/location-25"
+      ],
+      "verification": "Current company LinkedIn lists Navalur and Manapakkam; certification directory confirms DLF IT Park. Official office pages identify Chennai but the map-embedded details are not readable. Building operation not physically checked.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22Virtusa%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "NTT DATA",
+      "industry": "IT Services · Technology Consulting",
+      "location": "Manapakkam / Porur, Chennai",
+      "campus": "DLF Cybercity",
+      "description": "A global technology services company specialising in enterprise applications, cloud infrastructure, digital transformation and business operations.",
+      "website": "https://www.nttdata.com/",
+      "careers": "https://careers-inc.nttdata.com/go/Technology-Jobs-in-Chennai/3371200/",
+      "careerLabel": "Official Chennai technology jobs",
+      "sources": [
+        "https://nttdata.eightfold.ai/events/candidate/registration?plannedEventId=6nmoMNXB5Y",
+        "https://careers-inc.nttdata.com/go/Technology-Jobs-in-Chennai/3371200/"
+      ],
+      "verification": "Employer recruitment event identifies DLF Cybercity, Porur; the event is past and not promoted here. Current official Chennai technology careers page confirms ongoing city recruitment, not a specific campus assignment.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22NTT%20DATA%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "Hexaware Technologies",
+      "search": "Hexaware",
+      "industry": "IT Services · Automation",
+      "location": "Siruseri, Chennai",
+      "campus": "SIPCOT IT Park, H-5",
+      "description": "A technology services company focused on software engineering, cloud transformation, automation, data and artificial intelligence.",
+      "website": "https://hexaware.com/",
+      "careers": "https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?lastSelectedFacet=LOCATIONS&selectedLocationsFacet=300000000446279",
+      "careerLabel": "Hexaware recruitment portal · India",
+      "sources": [
+        "https://in.linkedin.com/company/hexaware-technologies",
+        "https://rc.linkedin.com/company/hexaware-technologies",
+        "https://hexaware.com/careers/"
+      ],
+      "verification": "Company profile lists H-5 SIPCOT IT Park, Siruseri. Hexaware main domain and careers landing page return an anti-bot challenge; company-branded Oracle India career board returns readable listings. Linkage from the challenged official landing page could not be independently followed. Verify manually before publishing.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22Hexaware%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "DXC Technology",
+      "industry": "IT Services · Enterprise Technology",
+      "location": "Guindy, Chennai",
+      "campus": "Olympia Technology Park (registered office)",
+      "description": "A global enterprise technology company providing application development, cloud services, cybersecurity and IT infrastructure solutions.",
+      "website": "https://dxc.com/",
+      "careers": "https://careers.dxc.com/",
+      "careerLabel": "Official careers",
+      "sources": [
+        "https://lei.bloomberg.com/leis/view/335800REQFK79XZHBJ98",
+        "https://indialei.in/detailed-information/361685/335800REQFK79XZHBJ98/dxc-technology-india-private-limited/",
+        "https://careers.dxc.com/job/24291660/senior-software-engineer-chennai-in/"
+      ],
+      "verification": "Current legal entity record lists Olympia Technology Park; official Chennai role confirms city presence. The building is a registered address, not independently confirmed as a current workplace for every team.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22DXC%20Technology%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "UST",
+      "industry": "Digital Transformation · Technology Services",
+      "location": "Thoraipakkam, Chennai",
+      "campus": "ASV Suntech Park",
+      "description": "A digital transformation company delivering product engineering, software development, cloud and technology consulting services.",
+      "website": "https://www.ust.com/",
+      "careers": "https://www.ust.com/en/jobsearch",
+      "careerLabel": "Official job search",
+      "sources": [
+        "https://www.ust.com/en/who-we-are/locations",
+        "https://asvgroup.in/business-scape/",
+        "https://www.ust.com/en/careers"
+      ],
+      "verification": "Official company locations list ASV Suntech Park, 148 OMR; property owner identifies Thoraipakkam. Official careers links directly to jobsearch.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22UST%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "CGI",
+      "industry": "IT Consulting · Business Services",
+      "location": "Manapakkam, Chennai",
+      "campus": "DLF IT Park",
+      "description": "A global IT and business consulting company providing software development, systems integration and managed technology services.",
+      "website": "https://www.cgi.com/",
+      "careers": "https://www.cgi.com/india/en/india/careers",
+      "careerLabel": "Official India careers",
+      "sources": [
+        "https://www.cgi.com/en/about-us/locations",
+        "https://www.cgi.com/india/en/india/careers"
+      ],
+      "verification": "Official location directory lists DLF IT Park, Shivaji Gardens, Chennai 600089. Official India careers page links to recruitment system.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22CGI%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "name": "Mphasis",
+      "industry": "IT Services · Cloud Technology",
+      "location": "Manapakkam, Chennai",
+      "campus": "DLF SEZ IT Park",
+      "description": "A technology services company specialising in cloud transformation, application development, artificial intelligence and enterprise digital solutions.",
+      "website": "https://www.mphasis.com/",
+      "careers": "https://careers.mphasis.com/home/hot-jobs/location-search/india.html",
+      "careerLabel": "Official India careers",
+      "sources": [
+        "https://www.mphasis.com/home/corporate/mphasis-contact-us.html",
+        "https://careers.mphasis.com/home.html"
+      ],
+      "verification": "Official contact page lists DLF SEZ IT Park, Manapakkam. India careers link is provided by the official careers homepage.",
+      "hrUrl": "https://www.linkedin.com/search/results/people/?keywords=%22Mphasis%22%20AND%20%28HR%20OR%20recruiter%20OR%20%22talent%20acquisition%22%20OR%20%22human%20resources%22%29&geoUrn=%5B%22106888327%22%5D",
+      "checkedAt": "2026-12-10"
+    }
+  ]
+}

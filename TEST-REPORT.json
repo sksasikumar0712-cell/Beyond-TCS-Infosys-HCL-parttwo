@@ -1,0 +1,53 @@
+{
+  "localBrowserTests": [
+    {
+      "viewport": "360x780",
+      "cards": 7,
+      "columns": 1,
+      "sticky": true,
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "automaticExternalRequests": [],
+      "localRequestFailures": [],
+      "allLinksMatchDataset": true
+    },
+    {
+      "viewport": "390x844",
+      "cards": 7,
+      "columns": 1,
+      "sticky": true,
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "automaticExternalRequests": [],
+      "localRequestFailures": [],
+      "allLinksMatchDataset": true
+    },
+    {
+      "viewport": "430x932",
+      "cards": 7,
+      "columns": 1,
+      "sticky": true,
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "automaticExternalRequests": [],
+      "localRequestFailures": [],
+      "allLinksMatchDataset": true
+    },
+    {
+      "viewport": "1440x1000",
+      "cards": 7,
+      "columns": 2,
+      "sticky": true,
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "automaticExternalRequests": [],
+      "localRequestFailures": [],
+      "allLinksMatchDataset": true
+    }
+  ],
+  "limitations": [
+    "Local HTTP server returned 200 via urllib; Chromium local navigation was blocked by administrator policy. Browser layout tests used the exact HTML with local images embedded as data URLs; external requests blocked. Signed-in LinkedIn results and short link redirect not tested. Real Instagram in-app browser not available.",
+    "Exact physical office operational status cannot be independently verified.",
+    "Social sharing preview uses a relative cover URL until final domain is supplied."
+  ]
+}
